@@ -1,0 +1,25 @@
+{
+  "name": "Unit 8 \u00b7 Social Studies \u2014 Who Will Win the Cup?",
+  "short_name": "Social Studies",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1a33",
+  "theme_color": "#0b1a33",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
